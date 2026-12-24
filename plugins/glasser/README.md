@@ -21,13 +21,13 @@ In Claude Code, install it from this repository.
 
 ## Charges and results
 
-Claude checks the price and asks for approval before a lookup. Each lookup is charged to the balance of the selected Workspace. Each paid Run has a spending limit that Glasser enforces. Search is billed per query, including empty searches. A fetch can read up to ten URLs. Glasser reserves for the submitted URLs and charges for successful ones, including cached or unchanged pages. A pending Run has no final charge yet.
+Claude checks the price and asks for approval before a lookup. Each lookup is charged to the balance of the selected Workspace, and Glasser never charges more than the maximum you approve. Search is billed per query, including searches that find nothing. Reading a page is billed per page, and a long page can cost more. If one data source fails, Glasser may try another within the same maximum. A pending Run has no final charge yet.
 
 If a request is interrupted, check recent Runs before buying the data again. If the available balance is too low, check the selected Workspace. If a page requires sign-in or blocks extraction, choose another public source. You can ask Claude to submit a dispute for affected Runs. Save the receipt to follow up with support. Submitting a dispute does not issue a refund.
 
 ## Data and permissions
 
-Claude sends Glasser a short endpoint search, the web query or page URLs, chosen endpoint, input, spending limit and request identifiers. Glasser sends the search terms or page addresses and relevant lookup options to TinyFish. Glasser records Run inputs, results and charges in the selected Workspace. Use public URLs and omit passwords, private links and unrelated personal data.
+Claude sends Glasser the search query or page address, the lookup options, your spending limit and request identifiers. Glasser sends the query or page address and the relevant options to a data provider that runs the search or reads the page. The result names the provider. Glasser records Run inputs, results and charges in the selected Workspace. Use public URLs and omit passwords, private links and unrelated personal data.
 
 The connector can list your Workspace names, check the selected balance, and read web Runs created through this connection. It can send your feedback or dispute and the affected Run IDs to Glasser when you ask. It cannot edit websites, switch Workspaces or add funds.
 

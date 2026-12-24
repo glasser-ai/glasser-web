@@ -1,7 +1,7 @@
 {
   "name": "glasser",
   "displayName": "Glasser",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Search the web and read the text of public pages with Glasser. Claude shows the price first and runs only after you agree.",
   "author": {
     "name": "Glasser",
@@ -14,5 +14,11 @@
   "termsOfServiceUrl": "https://glasser.ai/terms-of-service",
   "privacyPolicyUrl": "https://glasser.ai/privacy-policy",
   "icon": "./assets/logo.png",
-  "keywords": ["glasser", "web", "search", "research", "mcp"]
+  "keywords": [
+    "glasser",
+    "web",
+    "search",
+    "research",
+    "mcp"
+  ]
 }

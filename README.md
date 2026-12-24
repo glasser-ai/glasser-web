@@ -18,16 +18,16 @@ The first tool call opens your browser to sign in. Choose the Workspace to use a
 
 ## What you get
 
-- **Web search** — ranked results with titles, URLs and snippets, for the web, news or research papers.
-- **Page text** — the text of 1–10 public URLs in one call.
+- **Web search** — ranked results with titles, URLs and snippets.
+- **Page text** — the main text of a public page.
 
-Claude finds an endpoint, shows its price, and runs it only after you agree. Each Run is charged to the Workspace balance, never above the amount you agreed to.
+Claude shows the price and runs a lookup only after you agree. Each Run is charged to the Workspace balance, never above the amount you agreed to.
 
 | Tool | What it does | Charges |
 |---|---|---|
-| `glasser_discover` | find the offered endpoints | free |
-| `glasser_inspect` | read an endpoint's input and price | free |
-| `glasser_run` | run one endpoint | the shown price |
+| `glasser_discover` | list the two actions and their prices | free |
+| `glasser_inspect` | read an action's input and price | free |
+| `glasser_run` | search the web or read one page | the shown price |
 | `glasser_get_run` | read a Run and the rest of a long output | free |
 | `glasser_list_runs` | list Runs from this connection | free |
 | `glasser_balance` | read the Workspace balance | free |

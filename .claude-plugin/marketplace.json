@@ -8,14 +8,14 @@
   },
   "metadata": {
     "description": "Glasser for Claude: web search and the text of web pages.",
-    "version": "0.1.2"
+    "version": "0.1.3"
   },
   "plugins": [
     {
       "name": "glasser",
       "source": "./plugins/glasser",
       "description": "Search the web and read the text of public pages with Glasser. Claude shows the price first and runs only after you agree.",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "author": {
         "name": "Glasser",
         "url": "https://glasser.ai"
