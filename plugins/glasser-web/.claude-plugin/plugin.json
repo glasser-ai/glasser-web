@@ -1,8 +1,8 @@
 {
   "name": "glasser-web",
   "displayName": "Glasser",
-  "version": "0.1.0",
-  "description": "Search the web and read the text of public pages with Glasser. Start with a free daily quota. Claude shows the price first and runs only after you agree.",
+  "version": "0.1.1",
+  "description": "Search the web and read the text of public pages with Glasser. Claude shows the price first and runs only after you agree.",
   "author": {
     "name": "Glasser",
     "url": "https://glasser.ai",

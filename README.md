@@ -21,13 +21,13 @@ The first tool call opens your browser to sign in. Choose the Workspace to use a
 - **Web search** — ranked results with titles, URLs and snippets, for the web, news or research papers.
 - **Page text** — the text of 1–10 public URLs in one call.
 
-Claude finds an endpoint, shows its price, and runs it only after you agree. Each Workspace has a free daily quota. Beyond it, each Run is charged to the Workspace balance, never above the amount you agreed to.
+Claude finds an endpoint, shows its price, and runs it only after you agree. Each Run is charged to the Workspace balance, never above the amount you agreed to.
 
 | Tool | What it does | Charges |
 |---|---|---|
 | `glasser_discover` | find the offered endpoints | free |
-| `glasser_inspect` | read an endpoint's input, price and quota | free |
-| `glasser_run` | run one endpoint | free quota, or the shown price |
+| `glasser_inspect` | read an endpoint's input and price | free |
+| `glasser_run` | run one endpoint | the shown price |
 | `glasser_get_run` | read a Run and the rest of a long output | free |
 | `glasser_list_runs` | list Runs from this connection | free |
 | `glasser_balance` | read the Workspace balance | free |

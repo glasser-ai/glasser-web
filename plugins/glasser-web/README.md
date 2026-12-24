@@ -21,9 +21,7 @@ In Claude Code, install it from this repository.
 
 ## Charges and results
 
-Each Workspace has a free daily quota for searches and page reads. Claude shows the current quota before a lookup. The quota resets at 00:00 UTC. After it is used up, Claude shows the price of the paid endpoint and asks again.
-
-Claude checks the price and asks for approval before a lookup. Each paid Run has a spending limit that Glasser enforces. Search is billed per query, including empty searches. A fetch can read up to ten URLs. Glasser reserves for the submitted URLs and charges for successful ones, including cached or unchanged pages. A pending Run has no final charge yet.
+Claude checks the price and asks for approval before a lookup. Each lookup is charged to the balance of the selected Workspace. Each paid Run has a spending limit that Glasser enforces. Search is billed per query, including empty searches. A fetch can read up to ten URLs. Glasser reserves for the submitted URLs and charges for successful ones, including cached or unchanged pages. A pending Run has no final charge yet.
 
 If a request is interrupted, check recent Runs before buying the data again. If the available balance is too low, check the selected Workspace. If a page requires sign-in or blocks extraction, choose another public source. You can ask Claude to submit a dispute for affected Runs. Save the receipt to follow up with support. Submitting a dispute does not issue a refund.
 
