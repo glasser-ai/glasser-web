@@ -1,0 +1,24 @@
+{
+  "name": "glasser-web",
+  "displayName": "Glasser",
+  "version": "0.1.0",
+  "description": "Search the web and read the text of public pages with Glasser. Start with a free daily quota. Claude shows the price first and runs only after you agree.",
+  "author": {
+    "name": "Glasser",
+    "url": "https://glasser.ai",
+    "email": "support@glasser.ai"
+  },
+  "homepage": "https://glasser.ai",
+  "repository": "https://github.com/glasser-ai/glasser-web",
+  "license": "MIT",
+  "termsOfServiceUrl": "https://glasser.ai/terms-of-service",
+  "privacyPolicyUrl": "https://glasser.ai/privacy-policy",
+  "icon": "./assets/logo.png",
+  "keywords": [
+    "glasser",
+    "web",
+    "search",
+    "research",
+    "mcp"
+  ]
+}

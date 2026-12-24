@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "glasser-web": {
+      "type": "http",
+      "url": "https://api.glasser.ai/mcp/web"
+    }
+  }
+}

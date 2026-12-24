@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "glasser-web",
+  "owner": {
+    "name": "Glasser",
+    "email": "support@glasser.ai",
+    "url": "https://glasser.ai"
+  },
+  "metadata": {
+    "description": "Glasser for Claude: web search and the text of web pages.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "glasser-web",
+      "source": "./plugins/glasser-web",
+      "description": "Search the web and read the text of public pages with Glasser. Start with a free daily quota. Claude shows the price first and runs only after you agree.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Glasser",
+        "url": "https://glasser.ai"
+      },
+      "homepage": "https://glasser.ai",
+      "repository": "https://github.com/glasser-ai/glasser-web",
+      "license": "MIT",
+      "category": "data",
+      "keywords": [
+        "glasser",
+        "web",
+        "search",
+        "research",
+        "mcp"
+      ]
+    }
+  ]
+}
