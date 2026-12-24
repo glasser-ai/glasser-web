@@ -1,7 +1,7 @@
 ---
 name: glasser
 metadata:
-  version: "0.1.5"
+  version: "0.1.6"
 description: Live web data through the Glasser connector — web search and the text of web pages. Use when a task needs current web results or the text of a page; check the price with glasser_inspect, tell the user, and run it with glasser_run only after they agree. Also use for questions about Glasser web Runs, charges or feedback.
 ---
 
