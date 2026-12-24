@@ -1,7 +1,7 @@
 {
   "name": "glasser",
   "displayName": "Glasser",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Search the web and read the text of public pages with Glasser. Claude shows the price first and runs only after you agree.",
   "author": {
     "name": "Glasser",
@@ -11,6 +11,8 @@
   "homepage": "https://glasser.ai",
   "repository": "https://github.com/glasser-ai/glasser-web",
   "license": "MIT",
+  "documentationUrl": "https://github.com/glasser-ai/glasser-web#readme",
+  "supportUrl": "https://glasser.ai/contact",
   "termsOfServiceUrl": "https://glasser.ai/terms-of-service",
   "privacyPolicyUrl": "https://glasser.ai/privacy-policy",
   "icon": "./assets/logo.png",
