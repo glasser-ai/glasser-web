@@ -21,7 +21,7 @@ In Claude Code, install it from this repository.
 
 ## Charges and results
 
-Claude checks the price and asks for approval before a lookup. Each lookup is charged to the balance of the selected Workspace, and Glasser never charges more than the maximum you approve. Search is billed per query, including searches that find nothing. Reading a page is billed per page, and a long page can cost more. If one data source fails, Glasser may try another within the same maximum. A pending Run has no final charge yet.
+Claude checks the price and asks for approval before a lookup. Each lookup is charged to the balance of the selected Workspace, and Glasser never charges more than the maximum you approve. Search is billed per query, including searches that find nothing. Reading a page is billed per page, and a long page can cost more. A pending Run has no final charge yet.
 
 If a request is interrupted, check recent Runs before buying the data again. If the available balance is too low, check the selected Workspace. If a page requires sign-in or blocks extraction, choose another public source. You can ask Claude to submit a dispute for affected Runs. Save the receipt to follow up with support. Submitting a dispute does not issue a refund.
 
