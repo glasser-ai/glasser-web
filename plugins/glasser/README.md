@@ -27,7 +27,7 @@ If a request is interrupted, check recent Runs before buying the data again. If 
 
 ## Data and permissions
 
-Claude sends Glasser the search query or page address, the lookup options, your spending limit and request identifiers. Glasser sends the query or page address and the relevant options to a data provider that runs the search or reads the page. The result names the provider. Glasser records Run inputs, results and charges in the selected Workspace. Use public URLs and omit passwords, private links and unrelated personal data.
+Claude sends Glasser the search query or page address, the lookup options, your spending limit and request identifiers. Glasser sends the query or page address and the relevant options to a third-party data provider that runs the search or reads the page. Glasser records Run inputs, results and charges in the selected Workspace. Use public URLs and omit passwords, private links and unrelated personal data.
 
 The connector can list your Workspace names, check the selected balance, and read web Runs created through this connection. It can send your feedback or dispute and the affected Run IDs to Glasser when you ask. It cannot edit websites, switch Workspaces or add funds.
 
