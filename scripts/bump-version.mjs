@@ -14,7 +14,7 @@ if (!/^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/.test(next ?? "")) {
 const root = process.cwd();
 const targets = [
   [".claude-plugin/marketplace.json", (d) => { d.metadata.version = next; d.plugins[0].version = next; }],
-  ["plugins/glasser-web/.claude-plugin/plugin.json", (d) => { d.version = next; }],
+  ["plugins/glasser/.claude-plugin/plugin.json", (d) => { d.version = next; }],
 ];
 for (const [file, apply] of targets) {
   const p = path.join(root, file);
@@ -24,7 +24,7 @@ for (const [file, apply] of targets) {
   console.log(`${file} -> ${next}`);
 }
 
-const skillFile = "plugins/glasser-web/skills/glasser-web/SKILL.md";
+const skillFile = "plugins/glasser/skills/glasser/SKILL.md";
 const skillPath = path.join(root, skillFile);
 const skill = readFileSync(skillPath, "utf8");
 const versionLine = /^(metadata:\n(?:[ \t]+.*\n)*?[ \t]+version:\s*"?)[^"\s]+/m;

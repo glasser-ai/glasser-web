@@ -22,8 +22,8 @@ const readJson = (p) => {
 // no query string and no other toolset.
 const PLUGINS = [
   {
-    name: "glasser-web",
-    server: "glasser-web",
+    name: "glasser",
+    server: "glasser",
     url: "https://api.glasser.ai/mcp/web",
     // The marketplace's own metadata.version follows this plugin.
     marketplaceVersion: true,

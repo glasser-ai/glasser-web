@@ -9,7 +9,7 @@ This repository is a distribution package: configuration plus markdown. It ships
 **Claude Code**
 
 ```
-/plugin install glasser-web --marketplace glasser-ai/glasser-web
+/plugin install glasser --marketplace glasser-ai/glasser-web
 ```
 
 **claude.ai and Claude Desktop** — install **Glasser** from Claude's plugin directory once the listing is published.
@@ -35,7 +35,7 @@ Claude finds an endpoint, shows its price, and runs it only after you agree. Eac
 | `glasser_feedback` | send feedback when you ask | free |
 | `glasser_dispute` | dispute a Run when you ask | free |
 
-See the [plugin README](plugins/glasser-web/README.md) for example prompts, charges, and the data it sends.
+See the [plugin README](plugins/glasser/README.md) for example prompts, charges, and the data it sends.
 
 ## Network endpoints and credentials
 
@@ -49,7 +49,7 @@ The plugin sends no telemetry of its own. Glasser's [terms of service](https://g
 
 ## Releasing
 
-1. Edit files under `plugins/glasser-web/`.
+1. Edit files under `plugins/glasser/`.
 2. Run `node scripts/bump-version.mjs <version>`. Claude pins installs to the version.
 3. Run `node scripts/check-manifests.mjs`.
 4. Commit and push.

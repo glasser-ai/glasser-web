@@ -9,7 +9,7 @@ Install Glasser in Claude. Sign in to Glasser with OAuth and select the Workspac
 In Claude Code, install it from this repository.
 
 ```
-/plugin install glasser-web --marketplace glasser-ai/glasser-web
+/plugin install glasser --marketplace glasser-ai/glasser-web
 ```
 
 ## Try it
